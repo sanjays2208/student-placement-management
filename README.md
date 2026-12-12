@@ -1,5 +1,8 @@
 # Student Placement Management System
 A frontend campus placement practice portal built with HTML, CSS and JavaScript.
+## Live Demo
+
+[Click here to access the Student Placement Management System](https://sanjays2208.github.io/student-placement-management/)
 
 ## Features
 - Eight sample company listings with search, role filtering and eligibility checks.
